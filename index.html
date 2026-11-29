@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="KB App Studio — Thoughtfully designed apps, built for real life.">
+    <meta name="theme-color" content="#f5f5f7">
+    <title>KB App Studio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: #f5f5f7;
+            color: #1d1d1f;
+            font-family: -apple-system, BlinkMacSystemFont,
+                         "Helvetica Neue", Arial, sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        a:focus-visible {
+            outline: 3px solid #0066cc;
+            outline-offset: 5px;
+        }
+
+        header {
+            background: #ffffff;
+            border-bottom: 1px solid #e5e5e7;
+        }
+
+        nav {
+            max-width: 1000px;
+            margin: auto;
+            padding: 22px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand {
+            font-size: 17px;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+        }
+
+        nav a {
+            color: #515154;
+            font-size: 14px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 24px 80px;
+        }
+
+        .eyebrow {
+            color: #6e6e73;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 2px;
+        }
+
+        h1 {
+            margin: 24px 0;
+            font-size: clamp(44px, 8vw, 82px);
+            font-weight: 700;
+            line-height: 1.05;
+            letter-spacing: -0.055em;
+        }
+
+        .hero p {
+            color: #6e6e73;
+            font-size: 21px;
+            line-height: 1.6;
+        }
+
+        .apps {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px 24px 80px;
+        }
+
+        h2 {
+            font-size: 30px;
+            letter-spacing: -1px;
+        }
+
+        .app-grid {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+            gap: 24px;
+        }
+
+        .app-card {
+            background: #ffffff;
+            padding: 32px;
+            border-radius: 24px;
+            border: 1px solid #e8e8ed;
+        }
+
+        .category {
+            color: #6e6e73;
+            font-size: 13px;
+        }
+
+        .app-card h3 {
+            font-size: 23px;
+            letter-spacing: -0.5px;
+            margin: 12px 0;
+        }
+
+        .app-card p {
+            color: #515154;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        .app-link {
+            display: inline-block;
+            margin-top: 16px;
+            font-size: 15px;
+            font-weight: 500;
+        }
+
+        footer {
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px 24px 45px;
+            border-top: 1px solid #d2d2d7;
+            color: #6e6e73;
+            font-size: 12px;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            .hero {
+                padding: 70px 24px 50px;
+            }
+
+            .hero p {
+                font-size: 18px;
+            }
+
+            .app-card {
+                padding: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav aria-label="Main navigation">
+            <span class="brand">KB App Studio</span>
+            <a href="#apps">Apps</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="eyebrow">
+                INDEPENDENT APP STUDIO
+            </div>
+
+            <h1>
+                Small studio.<br>
+                Big ideas.
+            </h1>
+
+            <p>
+                Thoughtfully designed apps.<br>
+                Built for real life.
+            </p>
+        </section>
+
+        <section class="apps" id="apps">
+            <h2>Our Apps</h2>
+
+            <div class="app-grid">
+
+                <article class="app-card">
+                    <span class="category">
+                        Outdoor &amp; Hunting
+                    </span>
+
+                    <h3>
+                        Deer Calls - Hunting Sounds
+                    </h3>
+
+                    <p>
+                        Deer calling sounds and tools
+                        for planning your next hunt.
+                    </p>
+
+                    <a class="app-link"
+                       href="https://apps.apple.com/app/id6464109893">
+                        View on the App Store &rarr;
+                    </a>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2026 KB App Studio
+    </footer>
+
+</body>
+</html>
