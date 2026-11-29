@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Customer support for all apps developed by KB App Studio.">
+    <meta name="theme-color" content="#f5f5f7">
+    <title>App Support — KB App Studio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background: #f5f5f7;
+            color: #1d1d1f;
+            font-family: -apple-system, BlinkMacSystemFont,
+                         "Helvetica Neue", Arial, sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        a:focus-visible {
+            outline: 3px solid #0066cc;
+            outline-offset: 5px;
+        }
+
+        header {
+            background: #ffffff;
+            border-bottom: 1px solid #e5e5e7;
+        }
+
+        nav {
+            max-width: 1000px;
+            margin: auto;
+            padding: 22px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand {
+            font-size: 17px;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+            color: #1d1d1f;
+        }
+
+        nav a {
+            color: #515154;
+            font-size: 14px;
+        }
+
+        main {
+            flex: 1;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 90px 24px 50px;
+        }
+
+        .eyebrow {
+            color: #6e6e73;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 2px;
+        }
+
+        h1 {
+            margin: 24px 0;
+            font-size: clamp(44px, 8vw, 72px);
+            font-weight: 700;
+            line-height: 1.05;
+            letter-spacing: -0.055em;
+        }
+
+        .hero p {
+            color: #6e6e73;
+            font-size: 21px;
+            line-height: 1.6;
+        }
+
+        .support {
+            max-width: 800px;
+            margin: auto;
+            padding: 20px 24px 80px;
+        }
+
+        .support-card {
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 24px;
+            border: 1px solid #e8e8ed;
+        }
+
+        h2 {
+            margin: 0 0 16px;
+            font-size: 28px;
+            letter-spacing: -0.8px;
+        }
+
+        h3 {
+            margin: 0 0 16px;
+            font-size: 18px;
+            letter-spacing: -0.3px;
+        }
+
+        .support-card p,
+        .support-card li {
+            color: #515154;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        .email-link {
+            display: inline-block;
+            margin: 12px 0;
+            font-size: 20px;
+            font-weight: 500;
+            overflow-wrap: anywhere;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid #e8e8ed;
+            margin: 28px 0;
+        }
+
+        ul {
+            padding-left: 22px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        .note {
+            font-size: 13px !important;
+            color: #6e6e73 !important;
+        }
+
+        footer {
+            width: 100%;
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px 24px 45px;
+            border-top: 1px solid #d2d2d7;
+            color: #6e6e73;
+            font-size: 12px;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            .hero {
+                padding: 65px 24px 30px;
+            }
+
+            .hero p {
+                font-size: 18px;
+            }
+
+            .support-card {
+                padding: 24px;
+            }
+
+            .email-link {
+                font-size: 17px;
+            }
+
+            .support {
+                padding-bottom: 50px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav aria-label="Main navigation">
+            <a class="brand" href="/">KB App Studio</a>
+            <a href="/">Home</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="eyebrow">
+                WE'RE HERE TO HELP
+            </div>
+
+            <h1>App Support.</h1>
+
+            <p>
+                Need help with one of our apps?<br>
+                We'd love to hear from you.
+            </p>
+        </section>
+
+        <section class="support">
+
+            <article class="support-card">
+
+                <h2>Contact Us</h2>
+
+                <p>
+                    For questions, technical issues, purchases,
+                    or feedback about any of our apps,
+                    please contact us by email.
+                </p>
+
+                <a class="email-link"
+                   href="mailto:ab.barnes2023@yahoo.com">
+                    ab.barnes2023@yahoo.com
+                </a>
+
+                <hr>
+
+                <h3>To help us assist you, please include:</h3>
+
+                <ul>
+                    <li>App name</li>
+                    <li>App version</li>
+                    <li>Device model and iOS version</li>
+                    <li>A brief description of the issue</li>
+                    <li>Screenshots, if helpful</li>
+                </ul>
+
+                <p class="note">
+                    Please do not include passwords,
+                    payment card details, or other
+                    sensitive personal information.
+                </p>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer>
+        &copy; 2026 KB App Studio
+    </footer>
+
+</body>
+</html>
