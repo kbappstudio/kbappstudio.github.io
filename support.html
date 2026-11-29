@@ -4,9 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Customer support for all apps developed by KB App Studio.">
+    <meta name="description" content="Customer support for all KB App Studio applications.">
     <meta name="theme-color" content="#f5f5f7">
-    <title>App Support — KB App Studio</title>
+    <title>App Support | KB App Studio</title>
 
     <style>
         * {
@@ -15,9 +15,6 @@
 
         body {
             margin: 0;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
             background: #f5f5f7;
             color: #1d1d1f;
             font-family: -apple-system, BlinkMacSystemFont,
@@ -51,27 +48,37 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
         }
 
         .brand {
+            color: #1d1d1f;
             font-size: 17px;
             font-weight: 600;
             letter-spacing: -0.5px;
-            color: #1d1d1f;
         }
 
-        nav a {
+        .nav-links {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .nav-links a {
             color: #515154;
             font-size: 14px;
         }
 
-        main {
-            flex: 1;
+        .nav-links a[aria-current="page"] {
+            color: #1d1d1f;
+            font-weight: 600;
         }
 
         .hero {
             text-align: center;
-            padding: 90px 24px 50px;
+            padding: 90px 24px 65px;
         }
 
         .eyebrow {
@@ -83,7 +90,7 @@
 
         h1 {
             margin: 24px 0;
-            font-size: clamp(44px, 8vw, 72px);
+            font-size: clamp(44px, 8vw, 76px);
             font-weight: 700;
             line-height: 1.05;
             letter-spacing: -0.055em;
@@ -95,7 +102,7 @@
             line-height: 1.6;
         }
 
-        .support {
+        .content {
             max-width: 800px;
             margin: auto;
             padding: 20px 24px 80px;
@@ -104,8 +111,8 @@
         .support-card {
             background: #ffffff;
             padding: 40px;
-            border-radius: 24px;
             border: 1px solid #e8e8ed;
+            border-radius: 24px;
         }
 
         h2 {
@@ -115,19 +122,19 @@
         }
 
         h3 {
-            margin: 0 0 16px;
             font-size: 18px;
             letter-spacing: -0.3px;
+            margin: 0 0 16px;
         }
 
         .support-card p,
         .support-card li {
             color: #515154;
             font-size: 16px;
-            line-height: 1.7;
+            line-height: 1.8;
         }
 
-        .email-link {
+        .email {
             display: inline-block;
             margin: 12px 0;
             font-size: 20px;
@@ -137,26 +144,32 @@
 
         hr {
             border: 0;
-            border-top: 1px solid #e8e8ed;
+            border-top: 1px solid #e5e5e7;
             margin: 28px 0;
         }
 
         ul {
             padding-left: 22px;
-            margin-bottom: 20px;
+            margin-bottom: 0;
         }
 
         li {
-            margin-bottom: 6px;
+            margin-bottom: 8px;
         }
 
         .note {
-            font-size: 13px !important;
-            color: #6e6e73 !important;
+            margin-top: 24px;
+            padding: 18px 20px;
+            background: #f5f5f7;
+            border-radius: 14px;
+        }
+
+        .note p {
+            margin: 0;
+            font-size: 14px;
         }
 
         footer {
-            width: 100%;
             max-width: 1000px;
             margin: auto;
             padding: 30px 24px 45px;
@@ -166,9 +179,34 @@
             text-align: center;
         }
 
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 16px 24px;
+            margin-bottom: 24px;
+        }
+
+        .footer-links a {
+            color: #515154;
+            font-size: 13px;
+        }
+
         @media (max-width: 600px) {
+            nav {
+                padding: 18px 24px;
+            }
+
+            .nav-links {
+                gap: 18px;
+            }
+
+            .nav-links a {
+                font-size: 13px;
+            }
+
             .hero {
-                padding: 65px 24px 30px;
+                padding: 65px 24px 40px;
             }
 
             .hero p {
@@ -179,12 +217,8 @@
                 padding: 24px;
             }
 
-            .email-link {
+            .email {
                 font-size: 17px;
-            }
-
-            .support {
-                padding-bottom: 50px;
             }
         }
     </style>
@@ -194,8 +228,17 @@
 
     <header>
         <nav aria-label="Main navigation">
-            <a class="brand" href="/">KB App Studio</a>
-            <a href="/">Home</a>
+            <a class="brand" href="/">
+                KB App Studio
+            </a>
+
+            <div class="nav-links">
+                <a href="/#apps">Apps</a>
+                <a href="/support.html"
+                   aria-current="page">Support</a>
+                <a href="/privacy.html">Privacy</a>
+                <a href="/terms.html">Terms</a>
+            </div>
         </nav>
     </header>
 
@@ -214,26 +257,28 @@
             </p>
         </section>
 
-        <section class="support">
+        <section class="content" aria-label="Customer support">
 
             <article class="support-card">
 
                 <h2>Contact Us</h2>
 
                 <p>
-                    For questions, technical issues, purchases,
-                    or feedback about any of our apps,
-                    please contact us by email.
+                    For questions, technical issues,
+                    purchases, or feedback about any
+                    of our apps, please contact us by email.
                 </p>
 
-                <a class="email-link"
+                <a class="email"
                    href="mailto:ab.barnes2023@yahoo.com">
                     ab.barnes2023@yahoo.com
                 </a>
 
                 <hr>
 
-                <h3>To help us assist you, please include:</h3>
+                <h3>
+                    To help us assist you, please include:
+                </h3>
 
                 <ul>
                     <li>App name</li>
@@ -243,10 +288,61 @@
                     <li>Screenshots, if helpful</li>
                 </ul>
 
-                <p class="note">
-                    Please do not include passwords,
-                    payment card details, or other
-                    sensitive personal information.
+                <div class="note">
+                    <p>
+                        For your security, please do not
+                        send passwords, payment card details,
+                        or other sensitive personal information.
+                    </p>
+                </div>
+
+                <hr>
+
+                <h2>Purchases &amp; Subscriptions</h2>
+
+                <p>
+                    If you have purchased a premium feature,
+                    look for Restore Purchases within the app,
+                    where available.
+                </p>
+
+                <p>
+                    App Store subscriptions can be managed
+                    or cancelled through your Apple Account
+                    subscription settings.
+                </p>
+
+                <p>
+                    <a href="https://apps.apple.com/account/subscriptions">
+                        Manage Apple Subscriptions &rarr;
+                    </a>
+                </p>
+
+                <p>
+                    For refund requests related to App Store
+                    purchases, please visit Apple's
+                    Report a Problem website.
+                </p>
+
+                <p>
+                    <a href="https://reportaproblem.apple.com/">
+                        Request a Refund &rarr;
+                    </a>
+                </p>
+
+                <hr>
+
+                <h2>Privacy &amp; Terms</h2>
+
+                <p>
+                    Learn more about our privacy practices
+                    and the terms applicable to our apps.
+                </p>
+
+                <p>
+                    <a href="/privacy.html">Privacy Policy</a>
+                    &nbsp;&middot;&nbsp;
+                    <a href="/terms.html">Terms of Use</a>
                 </p>
 
             </article>
@@ -256,7 +352,18 @@
     </main>
 
     <footer>
-        &copy; 2026 KB App Studio
+
+        <div class="footer-links">
+            <a href="/">Home</a>
+            <a href="/support.html">Support</a>
+            <a href="/privacy.html">Privacy Policy</a>
+            <a href="/terms.html">Terms of Use</a>
+        </div>
+
+        <div>
+            &copy; 2026 KB App Studio
+        </div>
+
     </footer>
 
 </body>
