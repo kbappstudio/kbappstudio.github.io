@@ -4,9 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Terms of Use for applications and services developed by KB App Studio.">
+    <meta name="description" content="Terms of Use for applications and services provided by KB App Studio.">
     <meta name="theme-color" content="#f5f5f7">
-    <title>Terms of Use - KB App Studio</title>
+
+    <title>Terms of Use | KB App Studio</title>
 
     <style>
         * {
@@ -57,25 +58,33 @@
         }
 
         .brand {
+            color: #1d1d1f;
             font-size: 17px;
             font-weight: 600;
             letter-spacing: -0.5px;
+            white-space: nowrap;
         }
 
         .nav-links {
             display: flex;
+            align-items: center;
             flex-wrap: wrap;
             gap: 24px;
         }
 
-        nav a {
+        .nav-links a {
             color: #515154;
             font-size: 14px;
         }
 
+        .nav-links a.active {
+            color: #1d1d1f;
+            font-weight: 600;
+        }
+
         .hero {
             text-align: center;
-            padding: 90px 24px 60px;
+            padding: 90px 24px 80px;
         }
 
         .eyebrow {
@@ -86,7 +95,7 @@
         }
 
         h1 {
-            margin: 24px 0;
+            margin: 28px 0;
             font-size: clamp(42px, 8vw, 76px);
             font-weight: 700;
             line-height: 1.05;
@@ -94,6 +103,7 @@
         }
 
         .hero p {
+            margin: 0;
             color: #6e6e73;
             font-size: 21px;
             line-height: 1.6;
@@ -102,7 +112,7 @@
         .content {
             max-width: 900px;
             margin: auto;
-            padding: 20px 24px 80px;
+            padding: 24px 24px 80px;
         }
 
         .document {
@@ -115,49 +125,79 @@
         .updated {
             color: #6e6e73;
             font-size: 14px;
-            margin-bottom: 32px;
+            margin-bottom: 30px;
         }
 
         .notice {
             background: #f5f5f7;
             border-radius: 16px;
             padding: 20px;
-            margin-bottom: 32px;
+            margin-bottom: 36px;
             color: #515154;
             font-size: 15px;
             line-height: 1.7;
         }
 
+        .document section {
+            margin-bottom: 36px;
+        }
+
+        .document section:last-child {
+            margin-bottom: 0;
+        }
+
         h2 {
+            margin: 0 0 18px;
             font-size: 24px;
-            letter-spacing: -0.7px;
-            margin: 36px 0 16px;
+            font-weight: 700;
+            letter-spacing: -0.8px;
+            line-height: 1.3;
         }
 
         h3 {
-            font-size: 18px;
-            margin: 24px 0 12px;
+            margin: 24px 0 14px;
+            font-size: 20px;
+            letter-spacing: -0.4px;
         }
 
-        .document p,
-        .document li {
+        p, li {
             color: #515154;
             font-size: 16px;
             line-height: 1.8;
         }
 
+        p {
+            margin: 0 0 18px;
+        }
+
         ul {
             padding-left: 24px;
+            margin: 16px 0 22px;
         }
 
         li {
-            margin-bottom: 8px;
+            margin-bottom: 10px;
         }
 
-        .contact {
-            margin-top: 32px;
-            padding-top: 24px;
+        .app-disclosure {
+            background: #f5f5f7;
+            border-radius: 18px;
+            padding: 26px;
+            margin: 24px 0;
+        }
+
+        .app-disclosure h3 {
+            margin-top: 0;
+        }
+
+        .app-disclosure p:last-child {
+            margin-bottom: 0;
+        }
+
+        hr {
+            border: 0;
             border-top: 1px solid #e5e5e7;
+            margin: 36px 0;
         }
 
         footer {
@@ -175,20 +215,27 @@
             justify-content: center;
             flex-wrap: wrap;
             gap: 24px;
-            margin-bottom: 20px;
+            margin-bottom: 24px;
+        }
+
+        .footer-links a {
+            color: #515154;
+            font-size: 13px;
         }
 
         @media (max-width: 600px) {
             nav {
-                padding: 18px 20px;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 16px;
             }
 
             .nav-links {
-                gap: 14px;
+                gap: 18px;
             }
 
             .hero {
-                padding: 65px 24px 40px;
+                padding: 65px 24px 45px;
             }
 
             .hero p {
@@ -196,16 +243,24 @@
             }
 
             .content {
-                padding: 16px 16px 50px;
+                padding: 20px 16px 50px;
             }
 
             .document {
-                padding: 24px;
+                padding: 26px;
                 border-radius: 20px;
             }
 
             h2 {
                 font-size: 22px;
+            }
+
+            .app-disclosure {
+                padding: 20px;
+            }
+
+            .footer-links {
+                gap: 16px;
             }
         }
 
@@ -221,12 +276,17 @@
 
     <header>
         <nav aria-label="Main navigation">
-            <span class="brand">KB App Studio</span>
+            <a class="brand" href="/">
+                KB App Studio
+            </a>
 
             <div class="nav-links">
-                <a href="/">Home</a>
+                <a href="/#apps">Apps</a>
                 <a href="/support.html">Support</a>
                 <a href="/privacy.html">Privacy</a>
+                <a href="/terms.html"
+                   class="active"
+                   aria-current="page">Terms</a>
             </div>
         </nav>
     </header>
@@ -246,7 +306,7 @@
             </p>
         </section>
 
-        <section class="content">
+        <div class="content">
             <article class="document">
 
                 <div class="updated">
@@ -256,583 +316,1026 @@
                 <div class="notice">
                     Draft terms pending final review.
                     These terms are not yet effective.
+                    App-specific terms, purchase configurations,
+                    and applicable legal requirements must be
+                    verified before these terms become effective.
                 </div>
 
-                <h2>1. Introduction</h2>
-
-                <p>
-                    KB App Studio develops and maintains mobile
-                    applications designed to provide practical tools,
-                    utilities, entertainment, and other digital services.
-                </p>
-
-                <p>
-                    These Terms of Use govern your access to and use
-                    of applications and related services provided by
-                    KB App Studio.
-                </p>
-
-                <p>
-                    Once effective, these terms apply when you
-                    download, access, or use our applications.
-                    If you do not agree with these terms, you should
-                    discontinue use of the applicable application.
-                </p>
-
-                <h2>2. Scope of These Terms</h2>
-
-                <p>
-                    These terms are intended to apply across
-                    applications developed by KB App Studio.
-                    Features, pricing, availability, and functionality
-                    may differ between applications.
-                </p>
-
-                <p>
-                    References to advertising, subscriptions,
-                    location-based services, device monitoring,
-                    or other features apply only to applications
-                    that offer those features.
-                </p>
-
-                <h2>3. License to Use Our Applications</h2>
-
-                <p>
-                    Subject to these terms and the applicable
-                    app marketplace license agreement, you are
-                    granted a limited, non-exclusive license
-                    to use our applications on compatible devices.
-                </p>
-
-                <p>
-                    Your use of an application does not transfer
-                    ownership of its software, content, graphics,
-                    audio recordings, or other intellectual property.
-                </p>
-
-                <h2>4. Free and Paid Features</h2>
-
-                <p>
-                    Our applications may be offered as free downloads,
-                    paid downloads, or free applications with optional
-                    premium features.
-                </p>
-
-                <p>
-                    Depending on the application, premium access
-                    may include additional functionality, advanced
-                    tools, expanded content, or an advertising-free
-                    experience.
-                </p>
-
-                <p>
-                    The features included in a purchase or subscription
-                    will be described within the applicable application
-                    or its purchase screen.
-                </p>
-
-                <h2>5. In-App Purchases</h2>
-
-                <p>
-                    Some applications offer optional in-app purchases
-                    processed through the Apple App Store or another
-                    applicable app marketplace.
-                </p>
-
-                <p>
-                    Purchase prices, applicable taxes, available
-                    payment methods, and billing conditions are
-                    determined by the applicable marketplace
-                    and your account settings.
-                </p>
-
-                <p>
-                    The price displayed at the time of purchase
-                    is the applicable purchase price.
-                </p>
-
-                <h2>6. Lifetime and One-Time Purchases</h2>
-
-                <p>
-                    Certain applications may offer a one-time
-                    purchase that unlocks designated premium features
-                    without recurring subscription payments.
-                </p>
-
-                <p>
-                    Where described as Lifetime access, the purchase
-                    provides ongoing access to the designated
-                    entitlement for the supported application,
-                    subject to valid purchase status and applicable
-                    marketplace terms.
-                </p>
-
-                <p>
-                    Lifetime access does not constitute a guarantee
-                    of perpetual software updates, compatibility
-                    with all future devices, or indefinite availability
-                    of third-party services.
-                </p>
-
-                <p>
-                    Previously purchased entitlements remain subject
-                    to the original purchase terms and applicable
-                    consumer protection laws.
-                </p>
-
-                <h2>7. Auto-Renewable Subscriptions</h2>
-
-                <p>
-                    Some applications may offer auto-renewable
-                    subscriptions, including weekly, monthly,
-                    annual, or other subscription periods.
-                </p>
-
-                <ul>
-                    <li>
-                        Payment is charged to your applicable
-                        marketplace account when the purchase
-                        is confirmed.
-                    </li>
-
-                    <li>
-                        Subscriptions automatically renew unless
-                        canceled before the applicable renewal deadline.
-                    </li>
-
-                    <li>
-                        For Apple App Store subscriptions,
-                        renewal may be charged within 24 hours
-                        before the current subscription period ends.
-                    </li>
-
-                    <li>
-                        Subscription pricing and duration are
-                        displayed before purchase confirmation.
-                    </li>
-
-                    <li>
-                        You can manage or cancel subscriptions
-                        through your marketplace account settings.
-                    </li>
-                </ul>
-
-                <p>
-                    Deleting an application does not automatically
-                    cancel an active subscription.
-                </p>
-
-                <p>
-                    Purchasing a separate Lifetime entitlement
-                    does not automatically cancel an existing
-                    subscription.
-                </p>
-
-                <p>
-                    Apple users can manage their subscriptions at:
-                </p>
-
-                <p>
-                    <a href="https://apps.apple.com/account/subscriptions">
-                        Manage Apple Subscriptions
-                    </a>
-                </p>
-
-                <h2>8. Restore Purchases</h2>
-
-                <p>
-                    Applications offering eligible restorable
-                    purchases may provide a Restore Purchases
-                    function.
-                </p>
-
-                <p>
-                    Restoration may require an internet connection
-                    and access to the marketplace account originally
-                    associated with the purchase.
-                </p>
-
-                <p>
-                    If you experience difficulty restoring an
-                    eligible purchase, please contact our support team.
-                </p>
-
-                <h2>9. Refunds and Billing</h2>
-
-                <p>
-                    Purchases made through the Apple App Store
-                    are billed and processed by Apple.
-                </p>
-
-                <p>
-                    Refund requests are generally handled by
-                    the applicable marketplace in accordance
-                    with its policies and applicable law.
-                </p>
-
-                <p>
-                    Apple users may submit eligible refund
-                    requests through:
-                </p>
-
-                <p>
-                    <a href="https://reportaproblem.apple.com/">
-                        Apple Report a Problem
-                    </a>
-                </p>
-
-                <p>
-                    Nothing in these terms limits any mandatory
-                    refund or consumer protection rights available
-                    under applicable law.
-                </p>
-
-                <h2>10. Advertising</h2>
-
-                <p>
-                    Some free applications or free feature tiers
-                    may display advertisements provided by
-                    third-party advertising services.
-                </p>
-
-                <p>
-                    Advertising availability and personalization
-                    may depend on your region, consent preferences,
-                    device settings, and applicable law.
-                </p>
-
-                <p>
-                    Where an advertising-free premium experience
-                    is offered, its scope will be described
-                    within the applicable application.
-                </p>
-
-                <p>
-                    Additional information about advertising
-                    and related data processing is available
-                    in our Privacy Policy.
-                </p>
-
-                <h2>11. Third-Party Services</h2>
-
-                <p>
-                    Depending on the application, certain features
-                    may rely on third-party services for advertising,
-                    purchase management, weather information,
-                    maps, location search, or other functionality.
-                </p>
-
-                <p>
-                    Third-party services may have their own
-                    terms, privacy policies, technical limitations,
-                    and availability requirements.
-                </p>
-
-                <p>
-                    Temporary interruptions or changes to these
-                    services may affect application functionality.
-                </p>
-
-                <h2>12. Information and Utility Features</h2>
-
-                <p>
-                    Our applications may provide informational,
-                    monitoring, calculation, planning, or
-                    entertainment features.
-                </p>
-
-                <p>
-                    Information generated or displayed by these
-                    features may be approximate, incomplete,
-                    delayed, or affected by device capabilities
-                    and external data sources.
-                </p>
-
-                <h3>Weather and Location Information</h3>
-
-                <p>
-                    Weather forecasts, location information,
-                    astronomical calculations, and related
-                    planning tools are provided for general
-                    informational purposes.
-                </p>
-
-                <p>
-                    Forecasts and calculated results are not
-                    guarantees of actual environmental conditions.
-                    Users should consult appropriate official
-                    sources before making safety-critical decisions.
-                </p>
-
-                <h3>Outdoor and Hunting Applications</h3>
-
-                <p>
-                    Hunting sounds, wildlife information,
-                    solunar calculations, and outdoor planning
-                    tools are intended to assist with general
-                    planning and recreational activities.
-                </p>
-
-                <p>
-                    These features do not guarantee wildlife
-                    activity, hunting success, or safe conditions.
-                </p>
-
-                <p>
-                    Users are responsible for complying with
-                    local hunting regulations, wildlife protection
-                    laws, licensing requirements, land access rules,
-                    and restrictions on electronic calling devices.
-                </p>
-
-                <h3>Bluetooth and Device Monitoring</h3>
-
-                <p>
-                    Bluetooth scanning and signal monitoring
-                    features may provide estimates based on
-                    detectable wireless activity.
-                </p>
-
-                <p>
-                    Signal strength, estimated proximity,
-                    device classifications, and detection results
-                    may be affected by environmental conditions,
-                    hardware, and operating system limitations.
-                </p>
-
-                <p>
-                    Such results should not be treated as proof
-                    of a person's identity, device ownership,
-                    exact physical location, or personal safety.
-                </p>
-
-                <h3>Health and Wellness Information</h3>
-
-                <p>
-                    Where an application provides health,
-                    fitness, or wellness information, that
-                    information is intended for general
-                    educational or informational purposes.
-                </p>
-
-                <p>
-                    Unless expressly stated otherwise, these
-                    applications are not medical devices and
-                    are not intended to diagnose, treat, cure,
-                    or prevent medical conditions.
-                </p>
-
-                <p>
-                    Users should seek qualified professional
-                    advice for medical or health-related decisions.
-                </p>
-
-                <h2>13. Acceptable Use</h2>
-
-                <p>
-                    You agree to use our applications lawfully
-                    and responsibly.
-                </p>
-
-                <p>
-                    You must not use our applications to:
-                </p>
-
-                <ul>
-                    <li>
-                        Violate applicable laws or regulations.
-                    </li>
-
-                    <li>
-                        Infringe the rights or privacy of others.
-                    </li>
-
-                    <li>
-                        Harass, stalk, or unlawfully monitor
-                        another person.
-                    </li>
-
-                    <li>
-                        Interfere with application security
-                        or service availability.
-                    </li>
-
-                    <li>
-                        Fraudulently obtain purchases,
-                        subscriptions, or premium access.
-                    </li>
-
-                    <li>
-                        Distribute protected application content
-                        without appropriate authorization.
-                    </li>
-                </ul>
-
-                <p>
-                    These restrictions do not limit rights
-                    expressly permitted by applicable law
-                    or third-party software licenses.
-                </p>
-
-                <h2>14. Intellectual Property</h2>
-
-                <p>
-                    Application software, designs, branding,
-                    graphics, audio, and other content are owned
-                    by or licensed to KB App Studio or their
-                    respective rights holders.
-                </p>
-
-                <p>
-                    Third-party trademarks and licensed content
-                    remain the property of their respective owners.
-                </p>
-
-                <p>
-                    Open-source components remain subject to
-                    their applicable license terms.
-                </p>
-
-                <h2>15. Application Availability and Updates</h2>
-
-                <p>
-                    We may update our applications to improve
-                    functionality, security, compatibility,
-                    or performance.
-                </p>
-
-                <p>
-                    Features may change over time due to technical
-                    requirements, operating system updates,
-                    third-party service changes, or other
-                    operational considerations.
-                </p>
-
-                <p>
-                    Any changes affecting paid entitlements
-                    remain subject to applicable purchase terms
-                    and consumer protection laws.
-                </p>
-
-                <h2>16. Disclaimer of Warranties</h2>
-
-                <p>
-                    To the extent permitted by applicable law,
-                    our applications are provided on an
-                    "as is" and "as available" basis.
-                </p>
-
-                <p>
-                    We do not guarantee uninterrupted operation,
-                    complete accuracy, or compatibility with
-                    every device or operating system version.
-                </p>
-
-                <p>
-                    Nothing in these terms excludes warranties
-                    or guarantees that cannot lawfully be excluded.
-                </p>
-
-                <h2>17. Limitation of Liability</h2>
-
-                <p>
-                    To the extent permitted by applicable law,
-                    KB App Studio is not responsible for indirect
-                    or consequential losses arising from the
-                    use of, or inability to use, our applications.
-                </p>
-
-                <p>
-                    Users should exercise independent judgment
-                    when relying on information, estimates,
-                    forecasts, or other application outputs.
-                </p>
-
-                <p>
-                    Nothing in these terms excludes or limits
-                    liability where such exclusion or limitation
-                    is prohibited by applicable law.
-                </p>
-
-                <h2>18. Privacy</h2>
-
-                <p>
-                    Our Privacy Policy explains how information
-                    may be collected, used, processed, and shared
-                    in connection with our applications.
-                </p>
-
-                <p>
-                    <a href="/privacy.html">
-                        Read our Privacy Policy
-                    </a>
-                </p>
-
-                <h2>19. Apple App Store License Agreement</h2>
-
-                <p>
-                    For applications distributed through the
-                    Apple App Store, Apple's Standard Licensed
-                    Application End User License Agreement
-                    applies unless a valid custom license
-                    agreement is provided for the application.
-                </p>
-
-                <p>
-                    These Terms of Use supplement, and do not
-                    replace or override, the applicable Apple
-                    license agreement.
-                </p>
-
-                <p>
-                    <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">
-                        Apple Standard End User License Agreement
-                    </a>
-                </p>
-
-                <h2>20. Applicable Law and Consumer Rights</h2>
-
-                <p>
-                    These terms are subject to applicable law.
-                    Nothing in these terms removes or restricts
-                    mandatory consumer rights available in
-                    your country or region.
-                </p>
-
-                <p>
-                    Where a provision is found to be unenforceable,
-                    the remaining provisions continue to apply
-                    to the extent permitted by law.
-                </p>
-
-                <h2>21. Changes to These Terms</h2>
-
-                <p>
-                    We may update these terms to reflect
-                    changes in our applications, services,
-                    legal requirements, or business practices.
-                </p>
-
-                <p>
-                    Updated terms will be published on this page
-                    with a revised effective or updated date.
-                </p>
-
-                <p>
-                    Where required by applicable law, we will
-                    provide additional notice or obtain consent
-                    before material changes take effect.
-                </p>
-
-                <div class="contact">
-
-                    <h2>22. Contact Us</h2>
+                <section>
+                    <h2>1. Introduction</h2>
 
                     <p>
-                        If you have questions about these terms,
-                        application functionality, purchases,
-                        subscriptions, or other support matters,
-                        please contact us.
+                        KB App Studio develops and maintains mobile
+                        applications designed to provide practical
+                        tools, utilities, entertainment, and other
+                        digital services.
+                    </p>
+
+                    <p>
+                        These Terms of Use describe the conditions
+                        governing access to and use of applications
+                        and related services provided by KB App Studio.
+                    </p>
+
+                    <p>
+                        Different applications may offer different
+                        features, purchase options, and third-party
+                        services. Not every provision of these terms
+                        applies to every application.
+                    </p>
+
+                    <p>
+                        App-specific terms provide additional
+                        information about the conditions applicable
+                        to individual applications.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>2. Acceptance of Terms</h2>
+
+                    <p>
+                        Once effective, these terms apply to your
+                        use of the applicable applications and
+                        related services.
+                    </p>
+
+                    <p>
+                        By accessing or using an application after
+                        these terms become effective and after any
+                        required notice or acceptance, you agree
+                        to the applicable terms to the extent
+                        permitted by law.
+                    </p>
+
+                    <p>
+                        If you do not agree with the applicable
+                        terms, you should discontinue use of the
+                        application.
+                    </p>
+
+                    <p>
+                        Nothing in these terms limits rights that
+                        cannot lawfully be waived.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>3. Eligibility</h2>
+
+                    <p>
+                        You must be legally permitted to use the
+                        application and its features under the
+                        laws applicable to you.
+                    </p>
+
+                    <p>
+                        Where required, minors must obtain permission
+                        from a parent or legal guardian before using
+                        an application or making a purchase.
+                    </p>
+
+                    <p>
+                        Certain applications or activities may be
+                        subject to additional age restrictions,
+                        licensing requirements, or local regulations.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>4. License to Use</h2>
+
+                    <p>
+                        Subject to these terms and the applicable
+                        application store license, you are granted
+                        a limited, non-exclusive license to use
+                        the application on compatible devices
+                        that you own or control.
+                    </p>
+
+                    <p>
+                        The application is licensed, not sold.
+                        Purchasing an application or premium feature
+                        does not transfer ownership of its software,
+                        content, or intellectual property.
+                    </p>
+
+                    <p>
+                        Your license remains subject to applicable
+                        platform rules and mandatory legal rights.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>5. Acceptable Use</h2>
+
+                    <p>
+                        You agree to use our applications lawfully
+                        and responsibly.
+                    </p>
+
+                    <p>You must not:</p>
+
+                    <ul>
+                        <li>
+                            Use an application for unlawful,
+                            fraudulent, or abusive purposes.
+                        </li>
+
+                        <li>
+                            Attempt to bypass purchase verification,
+                            access controls, or security protections.
+                        </li>
+
+                        <li>
+                            Interfere with the operation, security,
+                            or availability of an application or
+                            related service.
+                        </li>
+
+                        <li>
+                            Distribute unauthorized copies of
+                            application software or content.
+                        </li>
+
+                        <li>
+                            Reverse engineer or modify an application
+                            except where expressly permitted by
+                            applicable law or license terms.
+                        </li>
+
+                        <li>
+                            Use an application to infringe the
+                            privacy, safety, or legal rights of others.
+                        </li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>6. Intellectual Property</h2>
+
+                    <p>
+                        Application designs, software, graphics,
+                        audio recordings, branding, text, and other
+                        content are owned by KB App Studio or used
+                        under applicable licenses.
+                    </p>
+
+                    <p>
+                        You may use application content as intended
+                        within the application and subject to its
+                        applicable license.
+                    </p>
+
+                    <p>
+                        You may not extract, redistribute, resell,
+                        or commercially exploit protected content
+                        without authorization, except where permitted
+                        by law or the applicable license.
+                    </p>
+
+                    <p>
+                        Third-party and open-source components
+                        remain subject to their respective licenses.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>7. Free and Premium Features</h2>
+
+                    <p>
+                        Some applications provide free functionality
+                        supported by advertising or offer optional
+                        premium features.
+                    </p>
+
+                    <p>
+                        Premium access may include additional tools,
+                        advanced functionality, expanded content,
+                        removal of advertising, or other benefits
+                        described within the application.
+                    </p>
+
+                    <p>
+                        Available features and purchase options may
+                        differ between applications, platforms,
+                        regions, and application versions.
+                    </p>
+
+                    <p>
+                        Applicable premium benefits and purchase
+                        conditions will be presented before purchase.
+                        Changes remain subject to existing purchase
+                        rights and applicable consumer protection laws.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>8. In-App Purchases</h2>
+
+                    <p>
+                        Applications may offer one-time purchases,
+                        non-consumable premium unlocks, or
+                        auto-renewable subscriptions.
+                    </p>
+
+                    <p>
+                        Purchases made through the Apple App Store
+                        are processed by Apple and are subject to
+                        applicable Apple payment and purchase terms.
+                    </p>
+
+                    <p>
+                        Prices, currencies, taxes, and available
+                        purchase options may vary by storefront
+                        and region.
+                    </p>
+
+                    <p>
+                        The applicable price and purchase conditions
+                        are displayed before you confirm a transaction.
+                    </p>
+
+                    <p>
+                        Premium access is granted according to the
+                        applicable product and verified purchase
+                        entitlement.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>9. Auto-Renewable Subscriptions</h2>
+
+                    <p>
+                        Applications offering auto-renewable
+                        subscriptions may provide different
+                        subscription durations and pricing options.
+                    </p>
+
+                    <ul>
+                        <li>
+                            Payment is charged to your Apple Account
+                            when the purchase is confirmed.
+                        </li>
+
+                        <li>
+                            Subscriptions automatically renew unless
+                            cancelled at least 24 hours before the
+                            end of the current subscription period.
+                        </li>
+
+                        <li>
+                            Your account may be charged for renewal
+                            within 24 hours before the current
+                            subscription period ends.
+                        </li>
+
+                        <li>
+                            You can manage or cancel subscriptions
+                            through your Apple Account settings.
+                        </li>
+
+                        <li>
+                            Deleting an application does not
+                            automatically cancel a subscription.
+                        </li>
+
+                        <li>
+                            Following cancellation, access generally
+                            continues until the end of the applicable
+                            paid period, subject to refunds,
+                            revocations, and applicable store rules.
+                        </li>
+                    </ul>
+
+                    <p>
+                        Subscription prices and renewal conditions
+                        are presented at the point of purchase.
+                        Price changes are subject to applicable
+                        platform notice and consent requirements.
+                    </p>
+
+                    <p>
+                        <a href="https://apps.apple.com/account/subscriptions">
+                            Manage Apple Subscriptions &rarr;
+                        </a>
+                    </p>
+                </section>
+
+                <section>
+                    <h2>10. Lifetime Purchases</h2>
+
+                    <p>
+                        Where offered, a lifetime purchase is a
+                        one-time, non-consumable purchase that
+                        provides the premium access described at
+                        the time of purchase without recurring
+                        subscription charges.
+                    </p>
+
+                    <p>
+                        Lifetime access is associated with the
+                        applicable application and purchase
+                        entitlement. It does not automatically
+                        provide premium access to unrelated
+                        applications or separately sold products.
+                    </p>
+
+                    <p>
+                        Lifetime purchases do not guarantee
+                        indefinite compatibility with future
+                        devices, operating systems, or external
+                        service providers.
+                    </p>
+
+                    <p>
+                        These limitations do not remove existing
+                        purchase rights, specific commitments made
+                        at the time of purchase, or remedies
+                        available under applicable law.
+                    </p>
+
+                    <p>
+                        Purchasing lifetime access does not
+                        automatically cancel an existing
+                        auto-renewable subscription. Any active
+                        subscription should be managed separately
+                        through your Apple Account settings.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>11. Restore Purchases</h2>
+
+                    <p>
+                        Eligible purchases may be restored using
+                        the Restore Purchases functionality
+                        available within the application.
+                    </p>
+
+                    <p>
+                        Restoration may require access to the
+                        Apple Account associated with the original
+                        purchase and an internet connection for
+                        purchase verification.
+                    </p>
+
+                    <p>
+                        Applications may use third-party purchase
+                        management services, including RevenueCat,
+                        to verify transactions and manage
+                        premium entitlements.
+                    </p>
+
+                    <p>
+                        If you experience difficulty restoring an
+                        eligible purchase, please contact our
+                        customer support.
+                    </p>
+
+                    <p>
+                        <a href="/support.html">
+                            Visit our Support page &rarr;
+                        </a>
+                    </p>
+                </section>
+
+                <section>
+                    <h2>12. Cancellation and Refunds</h2>
+
+                    <p>
+                        App Store subscriptions can be managed
+                        or cancelled through your Apple Account
+                        subscription settings.
+                    </p>
+
+                    <p>
+                        Refund requests for App Store purchases
+                        are generally handled by Apple in accordance
+                        with its applicable policies and legal
+                        requirements.
+                    </p>
+
+                    <p>
+                        Refund eligibility and processing may
+                        depend on the transaction, region,
+                        applicable law, and store policies.
+                    </p>
+
+                    <p>
+                        Nothing in these terms excludes statutory
+                        cancellation, refund, or other consumer
+                        rights.
+                    </p>
+
+                    <ul>
+                        <li>
+                            <a href="https://apps.apple.com/account/subscriptions">
+                                Manage Apple Subscriptions
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://reportaproblem.apple.com/">
+                                Request a Refund
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>13. Advertising</h2>
+
+                    <p>
+                        Some applications provide free access
+                        supported by advertising.
+                    </p>
+
+                    <p>
+                        Advertisements may be delivered by
+                        third-party advertising providers,
+                        including Google AdMob, where applicable.
+                    </p>
+
+                    <p>
+                        Advertising availability and presentation
+                        may depend on network conditions, regional
+                        requirements, service configuration,
+                        and your privacy choices.
+                    </p>
+
+                    <p>
+                        Where premium access includes removal of
+                        advertising, that benefit applies according
+                        to the applicable purchase conditions.
+                    </p>
+
+                    <p>
+                        Advertising-related data processing and
+                        privacy choices are described in our
+                        <a href="/privacy.html">Privacy Policy</a>.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>14. Third-Party Services</h2>
+
+                    <p>
+                        Applications may integrate third-party
+                        services to provide functionality,
+                        purchases, advertising, location searches,
+                        weather information, or other features.
+                    </p>
+
+                    <p>
+                        Depending on the application, these
+                        services may include:
+                    </p>
+
+                    <ul>
+                        <li>Apple App Store and in-app purchases.</li>
+                        <li>RevenueCat purchase management.</li>
+                        <li>Google AdMob advertising.</li>
+                        <li>Apple WeatherKit.</li>
+                        <li>Apple MapKit.</li>
+                        <li>
+                            Other services identified in the
+                            applicable app-specific disclosure.
+                        </li>
+                    </ul>
+
+                    <p>
+                        Third-party services may be subject to
+                        their own terms, privacy policies,
+                        availability, and technical limitations.
+                    </p>
+
+                    <p>
+                        External service interruptions may affect
+                        application functionality. This does not
+                        exclude responsibilities or remedies
+                        required by applicable law.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>15. Application Permissions</h2>
+
+                    <p>
+                        Certain application features may require
+                        access to device capabilities or system
+                        permissions.
+                    </p>
+
+                    <p>
+                        Depending on the application, these may
+                        include Bluetooth, location services,
+                        notifications, or other capabilities
+                        required for supported features.
+                    </p>
+
+                    <p>
+                        Permissions can generally be managed
+                        through your device settings.
+                    </p>
+
+                    <p>
+                        Declining or disabling a permission may
+                        limit features that genuinely depend
+                        on that permission.
+                    </p>
+
+                    <p>
+                        Declining advertising tracking authorization
+                        does not by itself prevent access to an
+                        application's core functionality.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>16. Information and Forecast Accuracy</h2>
+
+                    <p>
+                        Applications may provide calculations,
+                        forecasts, estimates, measurements,
+                        reference information, or other
+                        informational tools.
+                    </p>
+
+                    <p>
+                        Such information may be affected by
+                        limitations in source data, calculation
+                        methods, environmental conditions,
+                        device capabilities, or external services.
+                    </p>
+
+                    <p>
+                        Weather forecasts, astronomical calculations,
+                        solunar periods, and other estimates are
+                        provided for informational and planning
+                        purposes.
+                    </p>
+
+                    <p>
+                        They do not guarantee future conditions,
+                        animal activity, or particular outcomes.
+                    </p>
+
+                    <p>
+                        You should independently verify information
+                        when making important decisions and consult
+                        appropriate official sources for safety,
+                        emergency, or regulatory information.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>17. Outdoor and Hunting Applications</h2>
+
+                    <p>
+                        Applications designed for outdoor activities
+                        or hunting are intended to provide
+                        informational, planning, and sound-related
+                        tools.
+                    </p>
+
+                    <p>
+                        Hunting regulations, permitted methods,
+                        electronic calling restrictions, licensing
+                        requirements, seasons, and access rules
+                        vary by jurisdiction.
+                    </p>
+
+                    <p>
+                        The availability of an application or
+                        feature in a region does not establish
+                        that its use is lawful in that region.
+                    </p>
+
+                    <p>
+                        You are responsible for verifying and
+                        complying with applicable regulations
+                        and obtaining required permissions
+                        before using the application in the field.
+                    </p>
+
+                    <p>
+                        Applications do not guarantee successful
+                        hunting outcomes, wildlife responses,
+                        or safe environmental conditions.
+                    </p>
+
+                    <p>
+                        Always prioritize personal safety,
+                        responsible outdoor conduct, and
+                        official weather or emergency guidance.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>18. Bluetooth and Device Detection</h2>
+
+                    <p>
+                        Applications offering Bluetooth monitoring
+                        or device detection may display information
+                        derived from nearby wireless signals.
+                    </p>
+
+                    <p>
+                        Detection results may be affected by
+                        device settings, signal interference,
+                        environmental conditions, operating
+                        system restrictions, and broadcasting
+                        behavior.
+                    </p>
+
+                    <p>
+                        Signal strength and proximity estimates
+                        do not establish an exact physical
+                        distance, device ownership, personal
+                        identity, or the precise location
+                        of a device.
+                    </p>
+
+                    <p>
+                        Such applications are not guaranteed
+                        to detect every nearby device and
+                        should not be relied upon as a sole
+                        security, surveillance, or emergency
+                        detection system.
+                    </p>
+
+                    <p>
+                        Users must respect applicable privacy
+                        laws and the rights of others.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>19. Privacy</h2>
+
+                    <p>
+                        Our Privacy Policy describes how information
+                        is collected, used, processed, stored,
+                        and shared in connection with our
+                        applications and related services.
+                    </p>
+
+                    <p>
+                        App-specific disclosures provide additional
+                        information about individual applications
+                        and their service configurations.
+                    </p>
+
+                    <p>
+                        Where consent is required for a particular
+                        activity, acceptance of these Terms of Use
+                        does not replace that consent.
+                    </p>
+
+                    <p>
+                        <a href="/privacy.html">
+                            Read our Privacy Policy &rarr;
+                        </a>
+                    </p>
+                </section>
+
+                <section>
+                    <h2>20. Updates and Service Availability</h2>
+
+                    <p>
+                        Applications may receive updates to
+                        improve functionality, security,
+                        compatibility, and reliability.
+                    </p>
+
+                    <p>
+                        Certain features may require compatible
+                        devices, supported operating systems,
+                        internet connectivity, or continued
+                        availability of third-party services.
+                    </p>
+
+                    <p>
+                        Features may change or become unavailable
+                        due to technical, operational, legal,
+                        or external service requirements.
+                    </p>
+
+                    <p>
+                        Where required, material changes affecting
+                        purchased functionality will be handled
+                        in accordance with applicable notice
+                        requirements, existing purchase rights,
+                        and consumer protection laws.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>21. Disclaimer of Warranties</h2>
+
+                    <p>
+                        To the extent permitted by applicable law,
+                        applications and related services are
+                        provided on an "as is" and "as available"
+                        basis.
+                    </p>
+
+                    <p>
+                        We do not guarantee uninterrupted operation,
+                        complete accuracy of informational tools,
+                        compatibility with every device, or the
+                        absence of technical errors.
+                    </p>
+
+                    <p>
+                        Nothing in this section excludes warranties,
+                        guarantees, or obligations that cannot
+                        lawfully be excluded, including applicable
+                        statutory guarantees relating to digital
+                        products and services.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>22. Limitation of Liability</h2>
+
+                    <p>
+                        To the extent permitted by applicable law,
+                        KB App Studio is not responsible for
+                        indirect or consequential losses arising
+                        from use of an application, reliance on
+                        informational estimates, unauthorized use,
+                        or external service interruptions.
+                    </p>
+
+                    <p>
+                        This limitation does not exclude or restrict
+                        liability for fraud, intentional misconduct,
+                        death or personal injury caused by negligence,
+                        or any other liability that cannot lawfully
+                        be excluded or restricted.
+                    </p>
+
+                    <p>
+                        Applicable statutory remedies and consumer
+                        protection rights remain unaffected.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>23. Consumer Rights</h2>
+
+                    <p>
+                        These terms are subject to applicable
+                        consumer protection laws and other
+                        mandatory legal requirements.
+                    </p>
+
+                    <p>
+                        Nothing in these terms is intended to
+                        remove rights, guarantees, remedies,
+                        or protections that cannot lawfully
+                        be waived or restricted.
+                    </p>
+
+                    <p>
+                        If a provision conflicts with a mandatory
+                        legal requirement, that requirement
+                        prevails to the extent of the conflict.
+                    </p>
+
+                    <p>
+                        If any provision is found to be
+                        unenforceable, the remaining provisions
+                        continue to apply where legally permitted.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>24. Termination</h2>
+
+                    <p>
+                        You may discontinue use of an application
+                        at any time.
+                    </p>
+
+                    <p>
+                        Access may be restricted where reasonably
+                        necessary to address unlawful use,
+                        material violations of these terms,
+                        security threats, or applicable legal
+                        obligations.
+                    </p>
+
+                    <p>
+                        Any restriction remains subject to
+                        applicable law, required notice,
+                        and existing purchase rights.
+                    </p>
+
+                    <p>
+                        Discontinuing use or deleting an application
+                        does not automatically cancel an active
+                        subscription.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>25. Apple App Store Terms</h2>
+
+                    <p>
+                        Applications distributed through the
+                        Apple App Store are also subject to
+                        applicable Apple Media Services terms,
+                        purchase conditions, and application
+                        license agreements.
+                    </p>
+
+                    <p>
+                        Unless a separate custom application
+                        license agreement is expressly provided
+                        through the App Store, Apple's standard
+                        Licensed Application End User License
+                        Agreement applies to the application.
+                    </p>
+
+                    <p>
+                        These Terms of Use supplement applicable
+                        platform terms and do not replace
+                        mandatory Apple license provisions or
+                        statutory consumer rights.
+                    </p>
+
+                    <ul>
+                        <li>
+                            <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">
+                                Apple Standard End User License Agreement
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.apple.com/legal/internet-services/itunes/">
+                                Apple Media Services Terms and Conditions
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.apple.com/legal/privacy/">
+                                Apple Privacy Policy
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+
+                <hr>
+
+                <section>
+                    <h2>26. App-Specific Terms</h2>
+
+                    <p>
+                        The following terms supplement these
+                        general Terms of Use and describe
+                        conditions applicable to individual
+                        applications.
+                    </p>
+
+                    <div class="app-disclosure">
+
+                        <h3>Deer Calls - Hunting Sounds</h3>
+
+                        <p>
+                            Draft terms for the planned 2026 update.
+                        </p>
+
+                        <ul>
+                            <li>
+                                Provides deer calling sounds,
+                                solunar calculations, moon
+                                information, and weather forecasts
+                                for informational and planning
+                                purposes.
+                            </li>
+
+                            <li>
+                                Free access is planned to include
+                                individual playback of available
+                                deer calling sounds, today's
+                                solunar information, and supported
+                                current weather information.
+                            </li>
+
+                            <li>
+                                Premium access is planned to
+                                include advanced loop controls,
+                                Hunt Mode, expanded solunar
+                                calendar access, additional
+                                weather forecasts and details,
+                                and removal of advertising.
+                            </li>
+
+                            <li>
+                                Planned premium purchase options
+                                include weekly and monthly
+                                auto-renewable subscriptions
+                                and a one-time lifetime purchase.
+                            </li>
+
+                            <li>
+                                Eligible existing lifetime
+                                purchasers are intended to retain
+                                full premium access to the updated
+                                application without being required
+                                to purchase premium access again.
+                            </li>
+
+                            <li>
+                                Premium access is subject to
+                                verified purchase entitlements.
+                            </li>
+
+                            <li>
+                                Expiration of a subscription
+                                returns access to the applicable
+                                free features unless another
+                                valid premium entitlement exists.
+                            </li>
+
+                            <li>
+                                Solunar calculations do not
+                                guarantee wildlife activity
+                                or successful hunting outcomes.
+                            </li>
+
+                            <li>
+                                Weather forecasts and alerts
+                                are not substitutes for official
+                                emergency information or
+                                independent safety decisions.
+                            </li>
+
+                            <li>
+                                Users must comply with applicable
+                                hunting regulations, including
+                                restrictions on electronic
+                                animal calling devices.
+                            </li>
+                        </ul>
+
+                        <p>
+                            Purchase configurations, premium
+                            entitlements, advertising behavior,
+                            and final feature availability remain
+                            subject to release verification.
+                        </p>
+
+                    </div>
+
+                    <p>
+                        Additional app-specific terms will be
+                        added as the features and purchase
+                        conditions of other KB App Studio
+                        applications are reviewed.
+                    </p>
+                </section>
+
+                <hr>
+
+                <section>
+                    <h2>27. Changes to These Terms</h2>
+
+                    <p>
+                        These Terms of Use may be updated to
+                        reflect changes to our applications,
+                        services, purchase options, or applicable
+                        legal requirements.
+                    </p>
+
+                    <p>
+                        Updated terms will identify their
+                        effective date.
+                    </p>
+
+                    <p>
+                        Additional notice or acceptance will
+                        be provided where required by law.
+                    </p>
+
+                    <p>
+                        Changes do not retroactively remove
+                        existing purchase rights or mandatory
+                        consumer protections.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>28. Contact Us</h2>
+
+                    <p>
+                        If you have questions about these
+                        Terms of Use, our applications,
+                        purchases, or related services,
+                        please contact:
                     </p>
 
                     <p>
@@ -847,14 +1350,13 @@
 
                     <p>
                         <a href="/support.html">
-                            Visit our Support Page
+                            Visit our Support page &rarr;
                         </a>
                     </p>
-
-                </div>
+                </section>
 
             </article>
-        </section>
+        </div>
 
     </main>
 
@@ -864,6 +1366,7 @@
             <a href="/">Home</a>
             <a href="/support.html">Support</a>
             <a href="/privacy.html">Privacy Policy</a>
+            <a href="/terms.html">Terms of Use</a>
         </div>
 
         &copy; 2026 KB App Studio
