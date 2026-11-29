@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -115,6 +116,24 @@
             border: 1px solid #e8e8ed;
         }
 
+        .app-header {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .app-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 18px;
+            object-fit: contain;
+            flex-shrink: 0;
+        }
+
+        .app-info {
+            min-width: 0;
+        }
+
         .category {
             color: #6e6e73;
             font-size: 13px;
@@ -123,7 +142,7 @@
         .app-card h3 {
             font-size: 23px;
             letter-spacing: -0.5px;
-            margin: 12px 0;
+            margin: 6px 0 0;
         }
 
         .app-card p {
@@ -161,6 +180,16 @@
             .app-card {
                 padding: 24px;
             }
+
+            .app-icon {
+                width: 64px;
+                height: 64px;
+                border-radius: 14px;
+            }
+
+            .app-header {
+                gap: 14px;
+            }
         }
     </style>
 </head>
@@ -197,13 +226,26 @@
             <div class="app-grid">
 
                 <article class="app-card">
-                    <span class="category">
-                        Outdoor &amp; Hunting
-                    </span>
 
-                    <h3>
-                        Deer Calls - Hunting Sounds
-                    </h3>
+                    <div class="app-header">
+                        <img
+                            src="deer-calls-icon.png"
+                            alt="Deer Calls app icon"
+                            class="app-icon"
+                            width="80"
+                            height="80"
+                        >
+
+                        <div class="app-info">
+                            <span class="category">
+                                Outdoor &amp; Hunting
+                            </span>
+
+                            <h3>
+                                Deer Calls - Hunting Sounds
+                            </h3>
+                        </div>
+                    </div>
 
                     <p>
                         Deer calling sounds and tools
@@ -214,6 +256,7 @@
                        href="https://apps.apple.com/app/id6464109893">
                         View on the App Store &rarr;
                     </a>
+
                 </article>
 
             </div>
@@ -226,3 +269,4 @@
 
 </body>
 </html>
+
